@@ -40,12 +40,12 @@ export const PROJECTS: Project[] = [
     title: "Terminal Digital Twin",
     kicker: "Real-time 3D visualisation",
     summary:
-      "An interactive, browser-based 3D twin of a container terminal — a real port from OpenStreetMap, with the yard, vessels, quay cranes and straddle carriers moving through a replayed morning of operations.",
+      "An interactive, browser-based 3D twin of a container terminal — yard, vessels, cranes and straddle carriers rendered in geographic space.",
     blurb:
-      "Watch a 3D container terminal work through a morning: click any vessel, crane or carrier.",
+      "Explore a live-feeling 3D container terminal: click any vessel or box.",
     status: "live-demo",
     accent: "data",
-    stack: ["three.js", "WebGL", "TypeScript", "OpenStreetMap"],
+    stack: ["deck.gl", "WebGL", "Python", "Geospatial"],
     demoReady: false,
   },
   {

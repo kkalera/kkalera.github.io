@@ -28,13 +28,13 @@ const DETAILS: Record<
 > = {
   "digital-twin": {
     youWill: [
-      "Watch a morning play out — ships arrive with tugs, quay cranes work them and straddle carriers move boxes between quay and yard.",
-      "Pause, scrub and change the replay speed; follow every move in the activity feed.",
-      "Click any vessel, crane or carrier to inspect its live state, and jump between camera views.",
+      "Watch a full shift play out live — vessels berth, cranes work and straddle carriers move.",
+      "Toggle layers — containers by carrier or size, cranes, equipment, vessels.",
+      "Click any vessel or container to inspect its live state.",
     ],
     how: [
-      "The port is built from OpenStreetMap data and rendered in WebGL with three.js; every model, from vessels to cranes, is generated in code. Operational state arrives as a stream of timed events, so live feeds and replays drive the same scene.",
-      "The production version ingests live TOS, AIS and equipment feeds; this demo replays a scripted morning of fictional terminal activity.",
+      "Operational state is projected from a local terminal grid into real-world (WGS84) coordinates and rendered in WebGL with deck.gl.",
+      "The production version ingests live TOS, AIS and equipment feeds; this demo replays a scripted shift of fictional data.",
     ],
   },
   "integration-layer": {
