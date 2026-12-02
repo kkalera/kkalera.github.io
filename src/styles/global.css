@@ -76,3 +76,14 @@ body {
   background: var(--color-accent);
   color: #1a1206;
 }
+
+/* portscape 3D demo (Digital Twin page): its HUD in the site's colours */
+.ps-embed {
+  --ps-panel: rgba(18, 24, 36, 0.72);
+  --ps-text: var(--color-ink);
+  --ps-muted: var(--color-muted);
+  --ps-accent: var(--color-data);
+  --ps-accent-soft: #45c4f033;
+  --ps-border: #ffffff14;
+  --ps-font: var(--font-sans);
+}

@@ -1,0 +1,200 @@
+{
+  "presets": [
+    {
+      "name": "Port overview",
+      "x": 0,
+      "y": -600,
+      "dist": 9500,
+      "heading": 20,
+      "pitch": 40
+    },
+    {
+      "name": "Container terminal",
+      "x": -180,
+      "y": 1250,
+      "dist": 900,
+      "heading": 150,
+      "pitch": 30
+    },
+    {
+      "name": "Quay close-up",
+      "x": -330,
+      "y": 1270,
+      "dist": 260,
+      "heading": 110,
+      "pitch": 22
+    },
+    {
+      "name": "Car terminals",
+      "x": 1900,
+      "y": 1300,
+      "dist": 1500,
+      "heading": 300,
+      "pitch": 32
+    },
+    {
+      "name": "Outer harbour",
+      "x": 300,
+      "y": 1200,
+      "dist": 3500,
+      "heading": 330,
+      "pitch": 32
+    },
+    {
+      "name": "Inner docks",
+      "x": 1400,
+      "y": -1700,
+      "dist": 2600,
+      "heading": 10,
+      "pitch": 38
+    }
+  ],
+  "terminals": [
+    "terminal-demo.json"
+  ],
+  "vessels": [
+    {
+      "kind": "container",
+      "terminal": "demo-ct",
+      "length": 366,
+      "beam": 51,
+      "position": 430,
+      "load": 0.75,
+      "name": "Nordvik Meridian",
+      "status": "Alongside \u00b7 discharging"
+    },
+    {
+      "kind": "container",
+      "terminal": "demo-ct",
+      "length": 300,
+      "beam": 48,
+      "position": 950,
+      "load": 0.6,
+      "name": "Aurora Bay",
+      "status": "Alongside \u00b7 loading"
+    },
+    {
+      "kind": "tug",
+      "length": 32,
+      "beam": 12,
+      "x": -330,
+      "y": 1480,
+      "heading": 40,
+      "name": "Wielingen",
+      "status": "Assisting"
+    },
+    {
+      "kind": "tug",
+      "length": 28,
+      "beam": 11,
+      "x": -275,
+      "y": 1462,
+      "heading": 70,
+      "name": "Scheldewacht",
+      "status": "Standby"
+    },
+    {
+      "kind": "roro",
+      "length": 200,
+      "beam": 32,
+      "x": 2017,
+      "y": 1881,
+      "heading": 166,
+      "name": "Cassiopeia Highway",
+      "status": "Alongside \u00b7 loading cars"
+    },
+    {
+      "kind": "roro",
+      "length": 230,
+      "beam": 32,
+      "x": 1634,
+      "y": 463,
+      "heading": 159,
+      "name": "Polar Carrier",
+      "status": "Alongside"
+    },
+    {
+      "kind": "roro",
+      "length": 180,
+      "beam": 30,
+      "x": 1486,
+      "y": -1570,
+      "heading": 346,
+      "name": "Lys Express",
+      "status": "Alongside \u00b7 discharging cars"
+    },
+    {
+      "kind": "bulk",
+      "length": 190,
+      "beam": 32,
+      "x": 2500,
+      "y": -1504,
+      "heading": 185,
+      "load": 0.4,
+      "name": "Hanne Bulk",
+      "status": "Alongside"
+    },
+    {
+      "kind": "bulk",
+      "length": 180,
+      "beam": 30,
+      "x": 2130,
+      "y": -1327,
+      "heading": 2,
+      "load": 0.8,
+      "name": "Iron Countess",
+      "status": "Alongside \u00b7 discharging"
+    },
+    {
+      "kind": "tanker",
+      "length": 180,
+      "beam": 32,
+      "x": 2505,
+      "y": 2130,
+      "heading": 347,
+      "load": 0.6,
+      "name": "Saline Star",
+      "status": "Alongside \u00b7 loading"
+    },
+    {
+      "kind": "container",
+      "length": 300,
+      "beam": 48,
+      "x": -3500,
+      "y": 5200,
+      "heading": 250,
+      "load": 0.8,
+      "name": "Westhinder",
+      "status": "At anchor"
+    },
+    {
+      "kind": "bulk",
+      "length": 225,
+      "beam": 32,
+      "x": -1800,
+      "y": 6200,
+      "heading": 252,
+      "load": 0.9,
+      "name": "Blue Heron",
+      "status": "At anchor"
+    },
+    {
+      "kind": "tanker",
+      "length": 250,
+      "beam": 44,
+      "x": 1200,
+      "y": 6800,
+      "heading": 248,
+      "load": 0.8,
+      "name": "Ocean Vireo",
+      "status": "At anchor"
+    }
+  ],
+  "timezone": "Europe/Brussels",
+  "replays": [
+    {
+      "name": "Demo terminal morning",
+      "file": "replays/demo-day.jsonl.gz"
+    }
+  ]
+}
